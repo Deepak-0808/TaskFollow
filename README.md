@@ -42,7 +42,7 @@ Follow these steps to run **TaskFollow** locally.
 
 ### 1️⃣ Prerequisites
 
-- Node.js installed ([Download here](https://nodejs.org/))
+- Node.js installed
 - MongoDB Atlas account or a local MongoDB instance
 - Git installed
 
@@ -51,7 +51,7 @@ Follow these steps to run **TaskFollow** locally.
 ### 2️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/TaskFollow.git
+git clone https://github.com/Deepak-0808/TaskFollow.git
 cd TaskFollow
 ```
 

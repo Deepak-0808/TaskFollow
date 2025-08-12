@@ -88,7 +88,7 @@ REACT_APP_BASE_URL=http://localhost:5000/api
 
 Run Frontend Server:
 ```bash
-npm run dev
+npm run start
 ```
 The frontend will be available at:
 http://localhost:5173
